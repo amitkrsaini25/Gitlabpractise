@@ -1,1 +1,2 @@
 variable "x" {}
+variable "y" {}
